@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD de Productos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>CRUD DE PRODUCTOS</h1>
+
+        <form id="productoForm">
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre del producto"
+                required
+            >
+
+            <input
+                type="number"
+                id="precio"
+                placeholder="Precio"
+                required
+            >
+
+            <input
+                type="text"
+                id="categoria"
+                placeholder="Categoría"
+                required
+            >
+
+            <button type="submit">
+                Agregar Producto
+            </button>
+
+        </form>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th>Categoría</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaProductos">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
